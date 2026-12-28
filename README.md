@@ -1,2 +1,10 @@
 # ClipCraft
-ClipCraft is an early-stage tool that helps new creators make short faceless videos. Without it, they often juggle separate apps for voiceovers, captions, visuals and editing, which takes time and can be confusing. ClipCraft fills that gap by turning a script into a narrated, captioned vertical video in one workflow.
+Turn a text script into a narrated, captioned vertical video. Early stage.
+
+## Run
+    pip install -r requirements.txt
+    python clipcraft.py script.txt -o video.mp4
+
+One caption per line in the script. Wrap words in *stars* to make them red.
+The voice uses Google's text-to-speech through gTTS, so it needs internet.
+Use --silent to test without it.
